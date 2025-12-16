@@ -7,7 +7,7 @@ export default function Projects() {
       id: 1,
       title: "Portfolio Website",
       description: "Personal portfolio built with React and modern CSS.",
-      image: "/projects/animetracker.png",
+      image: "/projects/Portfolio.png",
       live: "https://yourportfolio.com",
       github: "https://github.com/Smasher-Lab/Portfolio.git",
       tech: ["React", "CSS"]
@@ -16,7 +16,7 @@ export default function Projects() {
       id: 2,
       title: "Keeper App",
       description: "Notes app with authentication and CRUD features.",
-      image: "/project2.png",
+      image: "/projects/Keeper-APp.png",
       live: "#",
       github: "#",
       tech: ["React", "Node.js"]

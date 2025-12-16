@@ -21,7 +21,7 @@ export default function Hero() {
       </div>
 
       <div className="Hero-Logo">
-        <img src="/profile.png" alt="Lalith profile" />
+        <img src="/projects/me.JPG" alt="Lalith profile" />
       </div>
     </section>
   );
