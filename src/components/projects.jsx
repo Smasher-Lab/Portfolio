@@ -9,7 +9,7 @@ export default function Projects() {
       description: "Personal portfolio built with React and modern CSS.",
       image: "/projects/animetracker.png",
       live: "https://yourportfolio.com",
-      github: "https://github.com/yourname/portfolio",
+      github: "https://github.com/Smasher-Lab/Portfolio.git",
       tech: ["React", "CSS"]
     },
     {
