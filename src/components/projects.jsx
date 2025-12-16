@@ -8,7 +8,7 @@ export default function Projects() {
       title: "Portfolio Website",
       description: "Personal portfolio built with React and modern CSS.",
       image: "/projects/Portfolio.png",
-      live: "https://yourportfolio.com",
+      live: "#",
       github: "https://github.com/Smasher-Lab/Portfolio.git",
       tech: ["React", "CSS"]
     },
@@ -18,7 +18,7 @@ export default function Projects() {
       description: "Notes app with authentication and CRUD features.",
       image: "/projects/Keeper-APp.png",
       live: "#",
-      github: "#",
+      github: "https://github.com/Smasher-Lab/Keeper.git",
       tech: ["React", "Node.js"]
     },
     {
@@ -26,8 +26,8 @@ export default function Projects() {
       title: "Anime Tracker",
       description:"Track your favorite anime series with a clean, intuitive interface. Features include watchlist management, episode tracking, and ratings.",
       image: "/projects/animetracker.png",
-      live: "#",
-      github: "#",
+      live: "",
+      github: "https://github.com/Smasher-Lab/My-Anime-Tracker.git",
       tech: ["HTML", "CSS", "JavaScript"]
     },
   ];
