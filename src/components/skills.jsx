@@ -14,6 +14,11 @@ export default function Skills() {
       title: "Databases",
       keywords: ["MongoDB", "PostgreSQL", "MySQL"],
     },
+    {
+      title : "pyhton",
+      keywords : ["pyhton"],
+      svg : "#"
+    }
   ];
 
   return (
@@ -23,8 +28,7 @@ export default function Skills() {
       <div className="skills-grid">
         {skills.map((skill, index) => (
           <div key={index}>
-            <h3>{skill.title}</h3>
-
+            <h3>{skill.title}</h3><span>{skill.svg}</span>
             <div className="keywords">
               {skill.keywords.map((keyword, i) => (
                 <span key={i}>{keyword}</span>

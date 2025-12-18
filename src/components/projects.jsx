@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 // import animetracker from "../assets/animetracker.png"
 
 export default function Projects() {
@@ -30,14 +30,24 @@ export default function Projects() {
       github: "https://github.com/Smasher-Lab/My-Anime-Tracker.git",
       tech: ["HTML", "CSS", "JavaScript"]
     },
+    {
+        id : 4,
+        title : "Whether App",
+        description : "small whether app with openApi integrated",
+        image : "#",
+        live : "#",
+        github : "#",
+        tech : ["html","css","javascript","Api"]
+      }
   ];
+  const [cards, setCards] = useState(3)
 
   return (
     <section className="Projects reveal" id="Projects">
       <h3 style={{marginBottom : "14px"}} >My Projects</h3>
 
       <div className="grid-of-myprojects">
-        {projects.map((project) => (
+        {projects.slice(0,cards).map((project) => (
           <div key={project.id}>
             <div
               className="projectimg"
@@ -66,9 +76,7 @@ export default function Projects() {
           </div>
         ))}
       </div>
-
-
-      <button style={{ marginTop: "30px" }}>View All Projects</button>
+      {cards < projects.length && <button style={{marginTop: "30px"}} onClick={()=>(setCards(projects.length))}>Viewmore</button>}
     </section>
   );
 }
