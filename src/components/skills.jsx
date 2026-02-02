@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 export default function Skills() {
   const skills = [
@@ -18,15 +18,22 @@ export default function Skills() {
       title : "pyhton",
       keywords : ["pyhton"],
       svg : "#"
+    },
+    {
+      title : "javascript",
+      keywords : ["java"],
+      svg : "#"
     }
   ];
+  const [cards, setCards] = useState(3)
+  
 
   return (
     <section className="Skills reveal" id="Skills">
       <h2 style={{ marginBottom: "14px" }}>My Skills</h2>
 
       <div className="skills-grid">
-        {skills.map((skill, index) => (
+        {skills.slice(0, cards  ).map((skill, index) => (
           <div key={index}>
             <h3>{skill.title}</h3><span>{skill.svg}</span>
             <div className="keywords">
@@ -37,6 +44,8 @@ export default function Skills() {
           </div>
         ))}
       </div>
+            {cards < skills.length && <button style={{marginTop: "30px"}} onClick={()=>(setCards(skills.length))}>Viewmore</button>}
+
     </section>
   );
 }
