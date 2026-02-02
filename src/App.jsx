@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/navbar";
 import Hero from "./components/Hero";
-import Skills from "./components/Skills";
+import Skills from "./components/skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import scrollReveal from "./scrollReveal";
