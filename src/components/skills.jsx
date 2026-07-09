@@ -1,73 +1,41 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
+import { placementData } from "../data/placementData";
 
 export default function Skills() {
-  const skills = [
-    {
-      title: "Frontend",
-      keywords: ["React", "JavaScript", "HTML", "CSS"],
-    },
-    {
-      title: "Backend",
-      keywords: ["Node.js", "Express", "Django"],
-    },
-    {
-      title: "Databases",
-      keywords: ["MongoDB", "PostgreSQL", "MySQL"],
-    },
-    {
-      title : "pyhton",
-      keywords : ["pyhton"],
-      svg : "#"
-    },
-    {
-      title : "javascript",
-      keywords : ["java"],
-      svg : "#"
-    }
-  ];
-  const [cards, setCards] = useState(3)
-  
+  const { software, electrical } = placementData.skills;
 
   return (
     <section className="Skills reveal" id="Skills">
-      <h2 style={{ marginBottom: "14px" }}>My Skills</h2>
+      <h2 className="section-title">Technical Expertise</h2>
+      <p style={{ textAlign: "center", marginBottom: "40px", maxWidth: "600px", margin: "0 auto 40px" }}>
+        A dual specialization combining Core Computer Science fundamentals with Electrical Engineering.
+      </p>
 
-      <div className="skills-grid">
-        {skills.slice(0, cards  ).map((skill, index) => (
-          <div key={index}>
-            <h3>{skill.title}</h3><span>{skill.svg}</span>
-            <div className="keywords">
-              {skill.keywords.map((keyword, i) => (
-                <span key={i}>{keyword}</span>
-              ))}
-            </div>
+      <div className="skills-split-container">
+        {/* Software & CS Fundamentals */}
+        <div className="skills-column software-skills">
+          <h3>Software Engineering & CS Core</h3>
+          <div className="keywords" style={{ marginTop: "0", gap: "12px" }}>
+            {software.map((skill, index) => (
+              <span key={index} className="skill-pill-tag" style={{ fontSize: "0.95rem", padding: "8px 16px" }}>
+                {skill}
+              </span>
+            ))}
           </div>
-        ))}
-      </div>
-            {cards < skills.length && <button style={{marginTop: "30px"}} onClick={()=>(setCards(skills.length))}>Viewmore</button>}
+        </div>
 
+        {/* Electrical & Hardware Systems */}
+        <div className="skills-column electrical-skills">
+          <h3>Electrical & Embedded Systems</h3>
+          <div className="keywords" style={{ marginTop: "0", gap: "12px" }}>
+            {electrical.map((skill, index) => (
+              <span key={index} className="skill-pill-tag electrical-pill" style={{ fontSize: "0.95rem", padding: "8px 16px" }}>
+                {skill}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
-
-
- {/* <div>
-          <h3>Frontend</h3>
-          <div className="keywords">
-            <span>React</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
-          </div>
-        </div>
-
-        <div>
-          <h3>Backend</h3>
-          <div className="keywords">
-            <span>Node.js</span><span>Express</span><span>Django</span>
-          </div>
-        </div>
-
-        <div>
-          <h3>Databases</h3>
-          <div className="keywords">
-            <span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span>
-          </div>
-        </div> */}

@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Hero() {
+export default function Hero({ onOpenResume }) {
   return (
     <section className="hero reveal" id="Home">
       <div className="Hero-info">
@@ -8,15 +8,12 @@ export default function Hero() {
           Hi, I'm <span>Lalith</span>
         </h1>
         <h3>
-          EEE Student at <span>NIT Puducherry</span> | <span>Web Developer</span>
+          EEE Student at <span>NIT Puducherry</span> | <span>Aspiring Software Developer</span>
         </h3>
 
-        <div className="Hero-btns">
+        <div className="Hero-btns" style={{ display: "flex", gap: "15px" }}>
           <a href="#Projects"><button>View Work</button></a>
-          <a href="#Contact"><button>Hire Me</button></a>
-          <a href="/resume.pdf" download>
-            <button>Download CV</button>
-          </a>
+          <button onClick={onOpenResume}>View Resume</button>
         </div>
       </div>
 
